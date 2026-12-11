@@ -2,7 +2,7 @@ Cone Segmentation (ML)
 
 DEFINITIONS
 
-- AUTHOR(S): Jianfei Liu (NEI/NIH), Andrei Volkov (NEI/NIH Contractor), and Johnny Tam (NEI/NIH), with research support from the Intramural Research Program of the National Institutes of Health.
+- AUTHOR(S): Jianfei Liu (NEI/NIH), Vineeta Das (NEI/NIH), Andrei Volkov (NEI/NIH Contractor), and Johnny Tam (NEI/NIH), with research support from the Intramural Research Program of the National Institutes of Health.
 - PROVIDER: the National Eye Institute (NEI), a participating institute of the National Institutes of Health (NIH), and an agency of the United States Government.
 - SOFTWARE: the human readable source code form, the machine readable, binary, object code form, and the related documentation for the modules of the Cone Segmentation (ML) software package, which is a software package for segmenting the boundaries of cone photoreceptors in non-confocal adaptive optics images such as split detection. 
 - RECIPIENT: the party that downloads the software.
